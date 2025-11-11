@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Sep_Vanced</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/geometric.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="js/mock-data.js" defer></script>
+    <script src="js/geometric-background.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body class="light-theme">
+    <!-- Geometric Background Canvas -->
+    <canvas id="geometric-canvas" class="geometric-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">Sep_Vanced</a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="work.html" class="nav-link">Work</a>
+                    <a href="about.html" class="nav-link active">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Controls -->
+                <div class="header-controls">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i data-lucide="sun" class="theme-icon"></i>
+                    </button>
+                    <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <i data-lucide="menu" class="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-nav" class="nav-mobile">
+        <div class="mobile-nav-overlay"></div>
+        <div class="mobile-nav-content">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="work.html" class="mobile-nav-link">Work</a>
+            <a href="about.html" class="mobile-nav-link active">About</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content page-content">
+        <div class="container">
+            <!-- Header -->
+            <div class="page-header">
+                <h1 class="page-title">About Me</h1>
+                <p class="page-description">
+                    Get to know more about my background, skills, and journey in web development.
+                </p>
+            </div>
+
+            <div class="about-layout">
+                <!-- Personal Info Sidebar -->
+                <div class="about-sidebar">
+                    <div class="profile-card">
+                        <div class="profile-avatar">
+                            <span class="avatar-text">Sep</span>
+                        </div>
+                        <h3 class="profile-name">Joseph M. Mangubat</h3>
+                        <p class="profile-title">Web Developer</p>
+                        
+                        <div class="profile-info">
+                            <div class="info-item">
+                                <i data-lucide="map-pin"></i>
+                                <span>Naulo, Santa Cruz, Zambales, Phillipines, 2213</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="mail"></i>
+                                <span>josephmangubat87@gmail.com</span>
+                            </div>
+                            <div class="info-item">
+                                <i data-lucide="phone"></i>
+                                <span>*63 961 4615 206</span>
+                            </div>
+                        </div>
+                        
+                        <button id="view-resume" class="btn btn-primary full-width">
+                            <i data-lucide="eye"></i>
+                            View Resume
+                        </button>
+
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="about-content">
+                    <!-- Skills Section -->
+                    <div class="content-card">
+                        <h3 class="card-title">Skills & Technologies</h3>
+                        <div class="skills-section">
+                            <div class="skill-category">
+                                <h4 class="skill-category-title">Frontend</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag skill-frontend">HTML5</span>
+                                    <span class="skill-tag skill-frontend">CSS3</span>
+                                    <span class="skill-tag skill-frontend">Tailwind CSS</span>
+                                    <span class="skill-tag skill-frontend">JavaScript</span>
+                                    <span class="skill-tag skill-frontend">JavaScriptES6+</span>
+                                    <span class="skill-tag skill-frontend">React</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4 class="skill-category-title">Backend</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag skill-backend">Node.js</span>
+                                    <span class="skill-tag skill-backend">Python</span>
+                                    <span class="skill-tag skill-backend">PHP</span>
+                                    <span class="skill-tag skill-backend">PHP8+</span>
+                                    <span class="skill-tag skill-backend">PHPMailer</span>
+                                    <span class="skill-tag skill-backend">JSON API</span>
+                                    <span class="skill-tag skill-backend">RESTful APIs</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4 class="skill-category-title">Database</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag skill-database">MongoDB</span>
+                                    <span class="skill-tag skill-database">MySQL</span>
+                                    <span class="skill-tag skill-database">PHPmyAdmin</span>
+                                </div>
+                            </div>
+                            
+                            <div class="skill-category">
+                                <h4 class="skill-category-title">Tools & Others</h4>
+                                <div class="skill-tags">
+                                    <span class="skill-tag skill-tools">Git</span>
+                                    <span class="skill-tag skill-tools">VS Code</span>
+                                    <span class="skill-tag skill-tools">Sublime Text</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Experience Section -->
+                    <div class="content-card">
+                        <h3 class="card-title">Experience</h3>
+                        <div class="timeline">
+                            
+                            <div class="timeline-item">
+                                <div class="timeline-marker timeline-experience"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-period">
+                                        <i data-lucide="calendar"></i>
+                                        January 13, 2025 - May 16, 2025
+                                    </div>
+                                    <h4 class="timeline-title">On the Job Trainee</h4>
+                                    <p class="timeline-company">President Ramon Magsaysay State University</p>
+                                    <p class="timeline-description">
+                                        Assisted in creating client websites, learned industry best practices, and gained hands-on experience with various web technologies.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education Section -->
+                    <div class="content-card">
+                        <h3 class="card-title">Education</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-marker timeline-education"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-period">
+                                        <i data-lucide="calendar"></i>
+                                        2021 - 2025
+                                    </div>
+                                    <h4 class="timeline-title">Bachelor of Science in Information Technology</h4>
+                                    <p class="timeline-company">President Ramon Magsaysay State University</p>
+                                    <p class="timeline-description">
+                                        Specialized in web development and software engineering with focus on modern programming languages and frameworks.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+</body>
+</html>

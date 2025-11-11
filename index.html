@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sep_Vanced</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/geometric.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="js/mock-data.js" defer></script>
+    <script src="js/geometric-background.js" defer></script>
+    <script src="js/backend-integration.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body class="light-theme">
+    <!-- Geometric Background Canvas -->
+    <canvas id="geometric-canvas" class="geometric-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">Sep_Vanced</a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="work.html" class="nav-link">Work</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link">Contact</a>
+                </nav>
+
+                <!-- Controls -->
+                <div class="header-controls">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i data-lucide="sun" class="theme-icon"></i>
+                    </button>
+                    <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <i data-lucide="menu" class="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-nav" class="nav-mobile">
+        <div class="mobile-nav-overlay"></div>
+        <div class="mobile-nav-content">
+            <a href="index.html" class="mobile-nav-link active">Home</a>
+            <a href="work.html" class="mobile-nav-link">Work</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="contact.html" class="mobile-nav-link">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            HI, I'M <span class="text-blue">JOSEPH M. MANGUBAT</span><br>
+                            <span class="hero-subtitle">BUT YOU CAN CALL ME <span class="text-blue">SEP</span></span>
+                        </h1>
+                        <p class="hero-description">
+                            I am graduate with a Bachelor's degree in Information Technology 
+                            and an intermediate level of experience in both front-end and back-end development.
+                        </p>
+                    </div>
+
+                    <!-- Skills Icons -->
+                    <div class="skills-icons">
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i data-lucide="globe"></i>
+                            </div>
+                            <span class="skill-label">Frontend</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i data-lucide="database"></i>
+                            </div>
+                            <span class="skill-label">Backend</span>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-icon">
+                                <i data-lucide="code"></i>
+                            </div>
+                            <span class="skill-label">Development</span>
+                        </div>
+                    </div>
+
+                    <!-- CTA Buttons -->
+                    <div class="hero-buttons">
+                        <a href="work.html" class="btn btn-primary">
+                            View My Work
+                            <i data-lucide="arrow-right"></i>
+                        </a>
+                        <a href="contact.html" class="btn btn-outline">
+                            Get In Touch
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick About Section -->
+        <section class="quick-about">
+            <div class="container">
+                <h2 class="section-title">What I Do</h2>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="globe"></i>
+                        </div>
+                        <h3 class="service-title">Frontend Development</h3>
+                        <p class="service-description">
+                            Creating responsive and interactive user interfaces with modern frameworks.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="database"></i>
+                        </div>
+                        <h3 class="service-title">Backend Development</h3>
+                        <p class="service-description">
+                            Building robust server-side applications and APIs.
+                        </p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i data-lucide="code"></i>
+                        </div>
+                        <h3 class="service-title">Full-Stack Solutions</h3>
+                        <p class="service-description">
+                            Delivering complete web applications from concept to deployment with modern best practices.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+</body>
+</html>

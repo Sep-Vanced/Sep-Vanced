@@ -1,0 +1,182 @@
+html<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Sep_Vanced</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/geometric.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="js/mock-data.js" defer></script>
+    <script src="js/geometric-background.js" defer></script>
+    <script src="js/backend-integration.js" defer></script>
+    <script src="js/contact.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body class="light-theme">
+    <!-- Geometric Background Canvas -->
+    <canvas id="geometric-canvas" class="geometric-canvas"></canvas>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <a href="index.html">Sep_Vanced</a>
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="nav-desktop">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="work.html" class="nav-link">Work</a>
+                    <a href="about.html" class="nav-link">About</a>
+                    <a href="contact.html" class="nav-link active">Contact</a>
+                </nav>
+
+                <!-- Controls -->
+                <div class="header-controls">
+                    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                        <i data-lucide="sun" class="theme-icon"></i>
+                    </button>
+                    <button id="mobile-menu-toggle" class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <i data-lucide="menu" class="menu-icon"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <nav id="mobile-nav" class="nav-mobile">
+        <div class="mobile-nav-overlay"></div>
+        <div class="mobile-nav-content">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="work.html" class="mobile-nav-link">Work</a>
+            <a href="about.html" class="mobile-nav-link">About</a>
+            <a href="contact.html" class="mobile-nav-link active">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content page-content">
+        <div class="container">
+            <!-- Header -->
+            <div class="page-header">
+                <h1 class="page-title">Get In Touch</h1>
+                <p class="page-description">
+                    Have a project in mind or just want to chat? I'd love to hear from you. Let's create something amazing together!
+                </p>
+            </div>
+
+            <div class="contact-layout">
+                <!-- Contact Information -->
+                <div class="contact-sidebar">
+                    <div class="content-card">
+                        <h3 class="card-title">Contact Information</h3>
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Email</h4>
+                                    <a href="mailto:joseph.mangubat87@gmail.com">joseph.mangubat87@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="phone"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Phone</h4>
+                                    <a href="tel:*63 961 4615 206">*63 961 4615 206</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-details">
+                                    <h4>Location</h4>
+                                    <span>Naulo, Santa Cruz, Zambales, Phillipines, 2213</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="content-card">
+                        <h3 class="card-title">Visit my Social</h3>
+                        <div class="social-links">
+                            <a href="https://github.com/Sep-Vanced" class="social-link" target="_blank">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://ph.jobstreet.com/profile/me" class="social-link" target="_blank">
+                                <i data-lucide="arrow-right"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/sep-vanced-598313381/?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="social-link" target="_blank">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                            <a href="https://www.facebook.com/joseph.menor.mangubat.2025" class="social-link" target="_blank">
+                                <i data-lucide="facebook"></i>
+                            </a>
+                            <a href="https://www.instagram.com/_sep.css?igsh=MWI4b2piZTZ4ZTgxeg==" class="social-link" target="_blank">
+                                <i data-lucide="instagram"></i>
+                            </a>
+                            
+                        </div>
+                    </div>
+
+                    <!-- Fun Fact -->
+                    <div class="content-card motivation-card">
+                        <h3 class="card-title">Let's Build Something Great!</h3>
+                        <p>
+                            I'm always excited to take on new challenges and collaborate on interesting projects. 
+                            Whether it's a small website or a complex web application, I'm here to help bring your ideas to life.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-content">
+                    <div class="content-card">
+                        <h3 class="card-title">Send a Message</h3>
+                        <form id="contact-form" class="contact-form" autocomplete="off" method="POST">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name">Name</label>
+                                    <input type="text" id="name" name="name" required placeholder="Your name" autocomplete="off">
+                                </div>
+                                <div class="form-group">
+                                    <label for="email">Email</label>
+                                    <input type="email" id="email" name="email" required placeholder="Your email address" autocomplete="off">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="subject">Subject</label>
+                                <input type="text" id="subject" name="subject" required placeholder="What's this email about?" autocomplete="off">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Message</label>
+                                <textarea id="message" name="message" required rows="5" placeholder="Just say hello or tell me about your project." autocomplete="off"></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary full-width" id="submit-btn">
+                                <i data-lucide="send"></i>
+                                Send Message
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Toast Container -->
+    <div id="toast-container" class="toast-container"></div>
+</body>
+</html>
